@@ -11,9 +11,13 @@ between pins 19 and 21 which are SPI data out and in.  The pin closest to the po
 and all of the odd numbers are towards the edge of the board and the even numbers towards the center of the board:
 
 Power button
+
 1 2
+
 3 4    | Center of the board
+
 5 6
+
 ...
 
 To build and test:
